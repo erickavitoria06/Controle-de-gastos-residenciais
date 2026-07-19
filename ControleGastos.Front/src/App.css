@@ -1,0 +1,245 @@
+/* Header do Dashboard */
+.dashboard-header {
+  background: linear-gradient(135deg, #1e3a8a 0%, #1d4ed8 100%);
+  color: #ffffff;
+  padding: 24px 40px;
+  margin-bottom: 32px;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+}
+
+.header-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo-icon {
+  font-size: 32px;
+  background-color: rgba(255, 255, 255, 0.15);
+  padding: 10px;
+  border-radius: 12px;
+}
+
+.main-title {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.sub-title {
+  margin: 4px 0 0 0;
+  font-size: 14px;
+  color: #93c5fd;
+  font-weight: 400;
+}
+
+/* Alertas de Mensagem */
+.toast-message {
+  max-width: 1400px;
+  margin: -12px auto 24px auto;
+  padding: 14px 24px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 1px 2px 0 rgba(0,0,0,0.05);
+}
+.toast-success {
+  background-color: #eafaf1;
+  color: #14532d;
+  border: 1px solid #bbf7d0;
+}
+.toast-error {
+  background-color: #fde8e8;
+  color: #9b1c1c;
+  border: 1px solid #f8b4b4;
+}
+
+/* Estrutura de Grid (Colunas) */
+.dashboard-grid {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  max-width: 1450px;
+  margin: 0 auto;
+  padding: 0 24px;
+  box-sizing: border-box;
+}
+
+.dashboard-column {
+  flex: 1;
+  min-width: 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.column-large {
+  flex: 1.3;
+}
+
+/* Blocos Brancos (Cards) */
+.dashboard-card {
+  background-color: var(--card-bg);
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  border: 1px solid var(--border-color);
+  box-sizing: border-box;
+}
+
+.card-title {
+  margin: 0 0 20px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #0f172a;
+  border-bottom: 2px solid #f1f5f9;
+  padding-bottom: 10px;
+}
+
+/* Labels e Caixas de Texto (Inputs) */
+.form-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.form-input {
+  width: 100%;
+  padding: 10px 14px;
+  margin-bottom: 16px;
+  box-sizing: border-box;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 14px;
+  color: var(--text-main);
+  background-color: var(--bg-primary);
+  outline: none;
+}
+.form-input:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* Botões Modernos */
+.btn {
+  width: 100%;
+  padding: 12px;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+.btn-primary { background-color: var(--primary-color); }
+.btn-primary:hover { background-color: #1d4ed8; }
+
+.btn-success { background-color: var(--success-color); }
+.btn-success:hover { background-color: #15803d; }
+
+.btn-danger-outline {
+  background-color: #fef2f2;
+  color: var(--danger-color);
+  border: 1px solid #fee2e2;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+.btn-danger-outline:hover {
+  background-color: var(--danger-color);
+  color: white;
+}
+
+/* Design das Tabelas */
+.responsive-table-wrapper {
+  overflow-x: auto;
+}
+
+.dashboard-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.table-header-row {
+  border-bottom: 2px solid var(--border-color);
+}
+.header-row-alt {
+  background-color: #f1f5f9;
+}
+
+.table-header-cell {
+  padding: 12px 8px;
+  font-weight: 600;
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+.table-row {
+  border-bottom: 1px solid #f1f5f9;
+}
+.table-row:hover {
+  background-color: #fafafa;
+}
+
+.table-cell {
+  padding: 14px 8px;
+  vertical-align: middle;
+}
+
+.table-empty {
+  padding: 30px 0;
+  text-align: center;
+  color: #94a3b8;
+  font-style: italic;
+}
+
+/* Quadro de Balanço da Casa */
+.box-consolidado {
+  margin-top: 24px;
+  padding: 20px;
+  border-radius: 12px;
+  box-sizing: border-box;
+}
+.consolidado-positivo {
+  background-color: #f0fdf4;
+  border: 1px solid #bbf7d0;
+}
+.consolidado-negativo {
+  background-color: #fdf2f2;
+  border: 1px solid #fbd5d5;
+}
+
+.consolidado-title {
+  margin: 0 0 12px 0;
+  color: #334155;
+  font-size: 15px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.resumo-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+.resumo-total-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px dashed #cbd5e1;
+}
